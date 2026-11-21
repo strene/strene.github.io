@@ -1,0 +1,15 @@
+{{- /*
+  Toggle the BibTeX block under a publication (see layouts/_shortcodes/entries.html).
+  Included on every page: PaperMod caches the footer per layout/kind, so a per-page
+  condition such as .HasShortcode would be evaluated only once.
+*/ -}}
+<script>
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.entry-bib-toggle');
+    if (!btn) return;
+    const bib = btn.closest('li').querySelector('.entry-bib');
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    bib.hidden = open;
+  });
+</script>

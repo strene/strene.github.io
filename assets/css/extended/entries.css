@@ -65,8 +65,46 @@
   text-decoration: none;
 }
 
-.post-content .entry-links a:hover {
+.post-content .entry-links a:hover,
+.entry-bib-toggle:hover {
   background: var(--code-bg);
+}
+
+.entry-bib-toggle {
+  font: inherit;
+  font-size: 0.8em;
+  padding: 0.05em 0.6em;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: none;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.entry-bib-toggle::after {
+  content: " ▾";
+  font-size: 0.85em;
+}
+
+.entry-bib-toggle[aria-expanded="true"] {
+  background: var(--code-bg);
+}
+
+.entry-bib-toggle[aria-expanded="true"]::after {
+  content: " ▴";
+}
+
+.post-content .entry-bib {
+  position: relative;
+  margin-top: 0.5em;
+}
+
+.post-content .entry-bib pre {
+  margin: 0;
+  font-size: 0.78em;
+  line-height: 1.45;
+  white-space: pre;
+  overflow-x: auto;
 }
 
 .entry-about summary {

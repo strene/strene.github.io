@@ -21,7 +21,7 @@
     </div>
     <div class="entry-title">{{ .title | safeHTML }}</div>
     {{- with .venue }}<div class="entry-venue">{{ . | markdownify }}</div>{{ end }}
-    {{- if or .doi .book_doi .url .pdf .video .sharedit }}
+    {{- if or .doi .book_doi .url .pdf .video .sharedit .bibtex }}
     <div class="entry-links">
       {{- with .doi }}<a href="{{ . }}">DOI</a>{{ end }}
       {{- with .book_doi }}<a href="{{ . }}">Book</a>{{ end }}
@@ -29,7 +29,12 @@
       {{- with .pdf }}<a href="{{ . | relURL }}">PDF</a>{{ end }}
       {{- with .video }}<a href="{{ . }}">Video</a>{{ end }}
       {{- with .sharedit }}<a href="{{ . }}">SharedIt</a>{{ end }}
+      {{- if .bibtex }}<button type="button" class="entry-bib-toggle" aria-expanded="false">BibTeX</button>{{ end }}
     </div>
+    {{- end }}
+    {{- with .bibtex }}
+    {{- /* The "highlight" wrapper lets PaperMod attach its copy button to the code block. */}}
+    <div class="entry-bib highlight" hidden><pre><code>{{ . }}</code></pre></div>
     {{- end }}
   </li>
   {{- end }}
