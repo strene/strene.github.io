@@ -1,0 +1,274 @@
+# Rendered by layouts/shortcodes/entries.html. Newest first within each section.
+- title: "Journal articles"
+  items:
+    - authors: "Ø. Klemetsdal"
+      year: 2026
+      title: "Dynamic coarsening for efficient simulation of geothermal energy applications"
+      venue: "*Geoenergy*. **4**, 1 (2026)."
+      doi: "https://doi.org/10.1144/geoenergy2026-006"
+    - authors: "F. Watson, Ø. Klemetsdal, K.O. Lye"
+      year: 2025
+      title: "Multifidelity Monte Carlo method for rapid uncertainty quantification in CO<sub>2</sub> storage applications"
+      venue: "*Comput Geosci* **29**, 32 (2025)."
+      doi: "https://doi.org/10.1007/s10596-025-10372-8"
+      sharedit: "https://rdcu.be/eyBOZ"
+    - authors: "K.-A. Lie, O. Møyner, Ø. Klemetsdal"
+      year: 2025
+      title: "Accelerating Nonlinear Convergence in Reservoir Simulation by Adaptive Relaxation and Nonlinear Domain-Decomposition Preconditioning"
+      venue: "*SPE J.*"
+      doi: "https://doi.org/10.2118/212199-PA"
+    - authors: "Ø. Klemetsdal, O. Andersen S. Krogstad, and H. M. Nilsen, E. Bastesen"
+      year: 2023
+      title: "Modelling and optimization of shallow underground thermal energy storage"
+      venue: "*Geoenergy*.**1**, (1)"
+      doi: "https://doi.org/10.1144/geoenergy2023-005"
+    - authors: "O. Møyner, A.F., Rasmussen, Ø. Klemetsdal, H. M. Nilsen, A. Moncorgé, K.-A. Lie"
+      year: 2023
+      title: "Nonlinear domain-decomposition preconditioning for robust and efficient field-scale simulation of subsurface flow"
+      venue: "*Comput. Geosci*."
+      doi: "https://doi.org/10.1007/s10596-023-10215-4"
+      sharedit: "https://rdcu.be/diqvn"
+      open_access: true
+    - authors: "E. Ahmed, Ø. Klemetsdal, X. Raynaud, O. Møyner, H. M. Nilsen"
+      year: 2022
+      title: "Adaptive timestepping, linearization, and a posteriori error control for multiphase flow of immiscible fluids in porous media with wells"
+      venue: "*SPE J*."
+      doi: "https://doi.org/10.2118/203974-PA"
+    - authors: "Ø. Klemetsdal, A. Moncorgé, H. M. Nilsen, O. Møyner, K.-A. Lie"
+      year: 2022
+      title: "An adaptive sequential fully implicit domain-decomposition solver"
+      venue: "*SPE J.* **27**, (01), 566–578"
+      doi: "https://doi.org/10.2118/203991-PA"
+    - authors: "Ø. Klemetsdal, O. Møyner, A. Moncorgé, H. M. Nilsen, K.-A. Lie"
+      year: 2022
+      title: "High-resolution compositional reservoir simulation with dynamic coarsening and local timestepping for unstructured grids"
+      venue: "*SPE J.* **26**, (06), 4157-4173"
+      doi: "https://doi.org/10.2118/203982-PA"
+    - authors: "Ø. Klemetsdal, A. Moncorgé, O. Møyner, K.-A. Lie"
+      year: 2022
+      title: "A numerical study of the additive Schwarz preconditioned exact Newton method (ASPEN) as a nonlinear preconditioner for immiscible and compositional porous media flow"
+      venue: "*Comput. Geosci.* **26**, 1045–1063"
+      doi: "https://doi.org/10.1007/s10596-021-10090-x"
+      open_access: true
+    - authors: "Ø. Klemetsdal, K.-A. Lie"
+      year: 2020
+      title: "Dynamic coarsening and local reordered nonlinear solvers for simulating transport in porous media"
+      venue: "*SPE J.* **25**, 2021–2040"
+      doi: "https://doi.org/10.2118/201089-PA"
+      open_access: true
+    - authors: "M. Collignon, Ø. Klemetsdal, O. Møyner, M. Alcanié, A. P. Rinaldi, H. M. Nilsen, M. Lupi"
+      year: 2020
+      title: "Evaluating thermal losses and storage capacity in high-temperature aquifer thermal energy storage (HT-ATES) systems with well operating limits: insights from a study-case in the Greater Geneva Basin, Switzerland"
+      venue: "*Geothermics.* **85**, 101773"
+      doi: "https://doi.org/10.1016/j.geothermics.2019.101773"
+    - authors: "Ø. Klemetsdal, A. F. Rasmussen, O. Møyner, K.-A. Lie"
+      year: 2020
+      title: "Efficient reordered nonlinear Gauss–Seidel solvers with higher order for black-oil models"
+      venue: "*Comput. Geosci*. **24**, 593–607"
+      doi: "https://doi.org/10.1007/s10596-019-09844-5"
+      sharedit: "https://rdcu.be/c7Aoo"
+    - authors: "Ø. Klemetsdal, O. Møyner, K.-A. Lie"
+      year: 2020
+      title: "Accelerating multiscale simulation of complex geomodels by use of dynamically adapted basis functions"
+      venue: "*Comput. Geosci.* **24**, 459–476"
+      doi: "https://doi.org/10.1007/s10596-019-9827-z"
+      sharedit: "https://rdcu.be/c7AoQ"
+    - authors: "Ø. Klemetsdal, O. Møyner, K.-A. Lie"
+      year: 2019
+      title: "Robust nonlinear Newton solver with adaptive interface-localized trust regions"
+      venue: "*SPE J.* **24**, 1576–1594"
+      doi: "https://doi.org/10.2118/195682-PA"
+      open_access: true
+    - authors: "R. L. Berge, Ø. Klemetsdal, K.-A. Lie"
+      year: 2019
+      title: "Unstructured Voronoi grids conforming to lower dimensional objects"
+      venue: "*Comput. Geosci*. **23**, 169–188"
+      doi: "https://doi.org/10.1007/s10596-018-9790-0"
+      sharedit: "https://rdcu.be/c7Ao0"
+- title: "Conference proceedings"
+  items:
+    - authors: "Ø. Klemetsdal, O. Andersen, O. Møyner"
+      year: 2025
+      title: "Fimbul.jl – fast, flexible, robust, and differentiable geothermal energy simulation in Julia"
+      venue: "*Sixth EAGE Global Energy Transition Conference & Exhibition (GET 2025)*, October 27-31 2025, Rotterdam, The Netherlands"
+      doi: "https://doi.org/10.3997/2214-4609.202521164"
+    - authors: "D, Urozayev, F. Watson, A, Ghaderi, B. Dupuy, K. O. Lye, Ø. Klemetsdal and P. Eliasson"
+      year: 2024
+      title: "CO2 monitoring design using Value-of-Information analysis with applications to the Sleipner project"
+      venue: "*17th Greenhouse Gas Control Technologies Conference (GHGT-17), 20-24 October 2024*"
+      doi: "https://dx.doi.org/10.2139/ssrn.5061990"
+    - authors: "S. Krishnamurthy, S. Cloete, G. Mondino. F. Watson[, Ø](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=5593527). Klemetsdal, E.-Roxana Popescu, J. Morud, P. Llewellyn, V Pugnet, R. Blom"
+      year: 2024
+      title: "Marrying Commercial Sorbents to the Optimum Temperature Swing Adsorption (TSA) Cycles Through Process Simulations and Techno-Economic Assessment"
+      venue: "*17th Greenhouse Gas Control Technologies Conference (GHGT-17), 20-24 October 2024*"
+      doi: "https://dx.doi.org/10.2139/ssrn.5032875"
+    - authors: "Ø. Klemetsdal, O. Andersen"
+      year: 2024
+      title: "Proxy models for rapid simulation of underground thermal energy storage"
+      venue: "*Fifth EAGE Global Energy Transition Conference & Exhibition (GET 2024),* 4-7 November 2024, Rotterdam, The Netherlands"
+      doi: "https://doi.org/10.3997/2214-4609.202421075"
+      pdf: "https://eageget.org/wp-content/uploads/sites/13/2024/09/75-GET24-Geothermal_.pdf"
+    - authors: "K.-A. Lie, O. Moyner, Ø. Klemetsdal, B. Skaflestad, A. Moncorgé and V. Kippe"
+      year: 2024
+      title: "Enhancing performance of complex reservoir models via convergence monitors"
+      venue: "*European Conference on the Mathematics of Geological Reservoirs (ECMOR 2024),* 2-5 Sep 2024"
+      doi: "https://doi.org/10.3997/2214-4609.202437057"
+    - authors: "F. Watson, Ø. Klemetsdal, K. O. Lye"
+      year: 2024
+      title: "Multifidelity multilevel Monte Carlo method for rapid uncertainty quantification in CO2 storage applications"
+      venue: "*European Conference on the Mathematics of Geological Reservoirs (ECMOR 2024),* 2-5 Sep 2024"
+      doi: "https://doi.org/10.3997/2214-4609.202437112"
+    - authors: "A. Minakov, Ø. Klemetsdal, M. Collignon, C. Gaina, I. Panea, M. Neukirch"
+      year: 2024
+      title: "Basin-scale modeling of the Baia Mare geothermal and ore-forming system"
+      venue: "*85th EAGE Annual Conference & Exhibition*, June 2024"
+      doi: "https://doi.org/10.3997/2214-4609.2024101335"
+    - authors: "O. Andersen, Ø. Klemetsdal"
+      year: 2024
+      title: "Conceptualizing, simulating and optimizing the integrated operation of a multi-component UTES system"
+      venue: "*85th EAGE Annual Conference & Exhibition*, June 2024"
+      doi: "https://doi.org/10.3997/2214-4609.2024101335"
+    - authors: "S. Krogstad, Ø. Klemetsdal, K.-A. Lie"
+      year: 2023
+      title: "Efficient adaptation and calibration of adjoint-based reduced-order coarse-grid network models"
+      venue: "*SPE Reservoir Simulation Conference (SPE RSC 2023)*, March 2023"
+      doi: "https://doi.org/10.2118/212207-MS"
+    - authors: "K.-A. Lie, O. Møyner, Ø. Klemetsdal"
+      year: 2023
+      title: "An adaptive Newton–ASPEN solver for complex reservoir models"
+      venue: "*SPE Reservoir Simulation Conference (SPE RSC 2023)*, Mar 2023"
+      doi: "https://doi.org/10.2118/212199-MS"
+    - authors: "H. Liu, X. Liao, K-.A. Lie, Ø. Klemetsdal, K. Bao, X. Zhao, A. Johansson, X. Raynaud"
+      year: 2023
+      title: "An integrated modeling framework for simulating complex transient flow in fractured reservoirs with 3D high-quality grids"
+      venue: "*SPE Reservoir Simulation Conference (SPE RSC 2023)*, Mar 2023."
+      doi: "https://doi.org/10.2118/212171-MS"
+    - authors: "F. Watson, H. M. Nilsen, Ø. Klemetsdal, S. Krishnamurthy, K. O. Lye"
+      year: 2022
+      title: "Efficient numerical simulation of vacuum swing adsorption using automatic differentiation"
+      venue: "*Proceedings of the 16th Greenhouse Gas Control Technologies Conference (GHGT-16)*, 23-24 Oct 2022"
+      doi: "https://dx.doi.org/10.2139/ssrn.4285687"
+      open_access: true
+    - authors: "O. Møyner, A. Rasmussen, Ø. Klemetsdal, H. M. Nilsen, A. Moncorgé, K. Lie"
+      year: 2022
+      title: "Nonlinear domain decomposition preconditioning for robust and efficient field-scale simulation of subsurface flow"
+      venue: "*European Conference on the Mathematics of Geological Reservoirs (ECMOR 2022),* 5-7 Sep 2022"
+      doi: "https://doi.org/10.3997/2214-4609.202244108"
+    - authors: "Ø. Klemetsdal, H. M. Nilsen, S. Krogstad, O. Andersen, E. Bastesen"
+      year: 2022
+      title: "Modeling and optimization of shallow geothermal heat storage"
+      venue: "*European Conference on the Mathematics of Geological Reservoirs (ECMOR 2022),* 5-7 Sep 2022"
+      doi: "https://doi.org/10.3997/2214-4609.202244109"
+    - authors: "E. Ahmed, Ø. Klemetsdal, X. Raynaud, O. Møyner, H. M. Nilsen"
+      year: 2021
+      title: "Adaptive time stepping, linearization and a posteriori error control for multiphase flow with wells"
+      venue: "*SPE Reservoir Simulation Conference (SPE RSC 2021),* On-Demand, Oct 2021"
+      doi: "https://doi.org/10.2118/203974-MS"
+    - authors: "A.-A. Grimstad, Ø. Klemetsdal"
+      year: 2021
+      title: "Efficiency of CO2 foam mobility control with heterogeneous reservoir properties"
+      venue: "*Short Papers from the 11th International Trondheim CCS Conference (TCCS–11*)*.* 22–23 Jun 2021"
+      url: "https://hdl.handle.net/11250/2786889"
+      open_access: true
+    - authors: "Ø. Klemetsdal, A. Moncorgé, O. Moyner, K.-A. Lie"
+      year: 2020
+      title: "Additive Schwarz preconditioned exact Newton method as a nonlinear preconditioner for multiphase porous media flow"
+      venue: "*European Conference on the Mathematics of Oil Recovery (ECMOR XVII),* Sep 2020"
+      doi: "https://doi.org/10.3997/2214-4609.202035050"
+    - authors: "Ø. Klemetsdal, O. Møyner, K.-A. Lie"
+      year: 2019
+      title: "Implicit high-resolution compositional simulation with optimal ordering of unknowns and adaptive spatial refinement"
+      venue: "*SPE Reservoir Simulation Conference(SPE RSC 2019),* Apr 2019"
+      doi: "https://doi.org/10.2118/193934-MS"
+    - authors: "A.-A. Grimstad, P. E. S. Bergmo, H. M. Nilsen, Ø. Klemetsdal"
+      year: 2018
+      title: "CO2 storage with mobility control"
+      venue: "*14th Greenhouse Gas Control Technologies Conference (GHGT-14)*, 21-26 Oct 2018"
+      doi: "https://dx.doi.org/10.2139/ssrn.3365966"
+      url: "https://ssrn.com/abstract=3365966"
+      open_access: true
+    - authors: "Ø. Klemetsdal, O Møyner, K.-A. Lie"
+      year: 2018
+      title: "Use of dynamically adapted basis functions to accelerate multiscale simulation of complex geomodels"
+      venue: "*16th European Conference on the Mathematics of Oil Recovery (ECMOR XVI)*, Sep 2018"
+      doi: "https://doi.org/10.3997/2214-4609.201802251"
+    - authors: "Ø. Klemetsdal, A. F. Rasmussen, O. Møyner, K.-A. Lie"
+      year: 2018
+      title: "Nonlinear Gauss-Seidel solvers with higher order for black-oil models"
+      venue: "*16th European Conference on the Mathematics of Oil Recovery (ECMOR XVI)*, Sep 2018"
+      doi: "https://doi.org/10.3997/2214-4609.201802130"
+    - authors: "Ø. Klemetsdal, O. Møyner, K.-A. Lie"
+      year: 2017
+      title: "Non-linear Newton solver for a polymer two-phase system using interface-localized trust regions"
+      venue: "*19th European Symposium on Improved Oil Recovery* (IOR 2017), Apr 2017"
+      doi: "https://doi.org/10.3997/2214-4609.201700356"
+    - authors: "Ø. Klemetsdal, R. L. Berge, K.-A. Lie, H. M. Nilsen, O. Møyner"
+      year: 2017
+      title: "Unstructured Gridding and Consistent Discretizations for Reservoirs with Faults and Complex Wells"
+      venue: "*SPE Reservoir Simulation Conference, (SPE RSC 2017)*, Feb 2017"
+      doi: "https://doi.org/10.2118/182666-MS"
+- title: "Peer-reviewed book chapters"
+  items:
+    - authors: "R. L. Berge, Ø. Klemetsdal, K.-A. Lie"
+      year: 2021
+      title: "Unstructured PEBI grids conforming to lower-dimensional objects"
+      venue: "*In: K.-A. Lie, O. Møyner (eds) Advanced Modeling with the MATLAB Reservoir Simulation Toolbox*. Cambridge University Press."
+      doi: "https://doi.org/10.1017/9781009019781.005"
+      open_access: true
+    - authors: "Ø. Klemetsdal, K.-A. Lie"
+      year: 2021
+      title: "Implicit discontinuous Galerkin methods for transport equations in porous media"
+      venue: "*In: K.-A. Lie, O. Møyner (eds) Advanced Modeling with the MATLAB Reservoir Simulation Toolbox*. Cambridge University Press."
+      doi: "https://doi.org/10.1017/9781009019781.007"
+      open_access: true
+    - authors: "M. Collignon, Ø. Klemetsdal, O. Møyner"
+      year: 2021
+      title: "Simulation of geothermal systems using MRST"
+      venue: "*In: K.-A. Lie, O. Møyner (eds) Advanced Modeling with the MATLAB Reservoir Simulation Toolbox*. Cambridge University Press."
+      doi: "https://doi.org/10.1017/9781009019781.018"
+      open_access: true
+    - authors: "Ø. Klemetsdal, O. Møyner, X. Raynaud, K.-A. Lie"
+      year: 2020
+      title: "A comparison of consistent discretizations for elliptic problems on polyhedral grids"
+      venue: "*In: R. Klöfkorn, E. Keilegavlen, F. A. Radu, J. Fuhrmann (eds) Finite Volumes for Complex Applications IX – Methods, Theoretical Aspects, Examples (FVCA 2020)* Springer Proceedings in Mathematics & Statistics, vol 323, pp 585–594. Springer, Cham."
+      doi: "https://doi.org/10.1007/978-3-030-43651-3_55"
+- title: "Posters"
+  items:
+    - authors: "M. Collignon, Ø. Klemetsdal, M. Catinat, G. Bethune, P. Ungemach, M. Antics, B. Brigaud"
+      year: 2025
+      title: "Réduire l’incertitude de la perméabilité dans les réservoirs carbonatés par une approche combinée de modélisation statistique et numérique: leçons du Bassin Parisien"
+      venue: "*Les Journées de la géothermie 2025*, June 19 – 20, 2025"
+      pdf: "/files/poster-jldg.pdf"
+- title: "Theses"
+  items:
+    - authors: "Ø. Klemetsdal"
+      year: 2019
+      title: "Efficient solvers for field-scale simulation of flow and transport in porous media"
+      venue: "*Doctoral thesis, Norwegian University of Science and Technology, Trondheim, Norway*, (2019:374). ISSN: 1503-8181."
+      url: "http://hdl.handle.net/11250/2641809"
+      open_access: true
+    - authors: "Ø. Klemetsdal"
+      year: 2016
+      title: "The virtual element method as a common framework for finite element and finite difference methods – numerical and theoretical analysis"
+      venue: "*Master’s thesis, Norwegian University of Science and Technology, Trondheim, Norway*"
+      url: "http://hdl.handle.net/11250/2405996"
+      open_access: true
+- title: "Popular science"
+  items:
+    - authors: "O. Andersen, Ø. Klemetsdal, M. Hjelstuen, H. Kauko"
+      year: 2025
+      title: "Banebrytende gjennombrudd kan spille en nøkkelrolle i fremtidens energisystem"
+      url: "https://www.altinget.no/artikkel/banebrytende-gjennombrudd-kan-spille-en-noekkelrolle-i-fremtidens-energisystem"
+      open_access: true
+    - authors: "Ø. Klemetsdal, O. Andersen, M. Hjelstuen"
+      year: 2022
+      title: "En viktig del av løsningen på fremtidens energibehov ligger rett under føttene våre"
+      venue: "*Forskersonen.no,* Oct 2022"
+      url: "https://forskersonen.no/geotermisk-energi-meninger-populaervitenskap/en-viktig-del-av-losningen-pa-fremtidens-energibehov-ligger-rett-under-fottene-vare/2097908"
+      open_access: true
+    - authors: "Ø. Klemetsdal, O. Møyner"
+      year: 2018
+      title: "Using physics to speed up reservoir simulation"
+      venue: "*European Consortium for Mathematics in Industry (ECMI)*, Sep 2018"
+      url: "https://ecmiindmath.org/2018/09/29/using-physics-to-speed-up-reservoir-simulation/"
+      open_access: true

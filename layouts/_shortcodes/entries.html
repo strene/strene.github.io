@@ -1,0 +1,40 @@
+{{- /*
+  Render a numbered list of entries (publications, talks, students) from a data file.
+  Usage: {{< entries file="publications" >}}
+  The data file is a list of sections: { title, items: [ {authors, year, title, venue, note, doi, book_doi, url, pdf, video, sharedit, open_access} ] }
+*/ -}}
+{{- $file := .Get "file" -}}
+{{- $own := site.Params.ownName -}}
+{{- with index hugo.Data $file -}}
+{{- range . }}
+<h2 id="{{ .title | anchorize }}">{{ .title }}</h2>
+<ol class="entries" reversed start="{{ len .items }}">
+  {{- range .items }}
+  <li>
+    <div class="entry-head">
+      {{- $authors := .authors | htmlEscape -}}
+      {{- if $own }}{{ $authors = replaceRE (printf "(%s)" $own) "<strong>$1</strong>" $authors }}{{ end -}}
+      <span class="entry-authors">{{ $authors | safeHTML }}</span>
+      {{- with .year }} <span class="entry-year">({{ . }})</span>{{ end }}
+      {{- with .note }} <span class="entry-note">{{ . }}</span>{{ end }}
+      {{- if .open_access }} <span class="entry-badge" title="Open access">Open access</span>{{ end }}
+    </div>
+    <div class="entry-title">{{ .title | safeHTML }}</div>
+    {{- with .venue }}<div class="entry-venue">{{ . | markdownify }}</div>{{ end }}
+    {{- if or .doi .book_doi .url .pdf .video .sharedit }}
+    <div class="entry-links">
+      {{- with .doi }}<a href="{{ . }}">DOI</a>{{ end }}
+      {{- with .book_doi }}<a href="{{ . }}">Book</a>{{ end }}
+      {{- with .url }}<a href="{{ . }}">Link</a>{{ end }}
+      {{- with .pdf }}<a href="{{ . | relURL }}">PDF</a>{{ end }}
+      {{- with .video }}<a href="{{ . }}">Video</a>{{ end }}
+      {{- with .sharedit }}<a href="{{ . }}">SharedIt</a>{{ end }}
+    </div>
+    {{- end }}
+  </li>
+  {{- end }}
+</ol>
+{{- end }}
+{{- else }}
+{{- errorf "entries shortcode: no data file %q (in %s)" $file .Position }}
+{{- end }}

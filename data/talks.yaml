@@ -1,0 +1,154 @@
+# Rendered by layouts/shortcodes/entries.html. Newest first within each section.
+- title: "Conference talks"
+  items:
+    - authors: "O. Møyner, Ø. Klemetsdal, A. Brostrøm, S. Krogstad, K.-A. Lie"
+      year: 2026
+      title: "Jutul.jl: Fully Differentiable Finite-Volume Simulation in Julia"
+      venue: "*17th World Congress on Computational Mechanics (WCCM) and 10 th European Congress on Computational Methods in Applied Sciences and Engineering (ECCOMAS)*, 19 – 24 July 2026, Munich, Germany"
+      pdf: "/files/jutul-wccm-eccomas-2026-klemetsdal-no-video-1-1.pdf"
+    - authors: "Ø. Klemetsdal"
+      year: 2026
+      title: "Modelling, calibration, and optimization of FTES using Fimbul.jl, with examples from real cases"
+      venue: "*Fracture Thermal Energy Storage (FTES) Online Workshop 2026*, IEA Geothermal Heating and Cooling Working Group, May 26, 2026"
+      pdf: "/files/iea-ftes-2026-klemetsdal-no-video.pdf"
+    - authors: "Ø. Klemetsdal"
+      year: 2025
+      title: "Digital twinning of underground thermal energy storage (UTES) systems"
+      venue: "[GeoEnergy 2025](https://www.geanorway.no/geoenergy-2025/)*, November 11-12 2025, Bergen, Norway*"
+      pdf: "/files/geoenergy-2025-klemetsdal.pdf"
+    - authors: "Ø. Klemetsdal, O. Andersen, O. Møyner"
+      year: 2025
+      title: "Fimbul.jl – fast, flexible, robust, and differentiable geothermal energy simulation in Julia"
+      venue: "*Sixth EAGE Global Energy Transition Conference & Exhibition (GET 2025)*, October 27-31 2025, Rotterdam, The Netherlands"
+      pdf: "/files/fimbul-get-2025-no-video.pdf"
+    - authors: "Ø. Klemetsdal, O. Andersen, S Krogstad, O. Møyner"
+      year: 2025
+      title: "Prediktive digitale tvillinger for optimal drift av GeoTermos"
+      venue: "*GeoTermos-festivalen 2025, May 22 2025, Trondheim, Norway*"
+      pdf: "/files/geotermos-festivalen-2025-klemetsdal-web.pdf"
+    - authors: "Ø. Klemetsdal, O. Andersen, S Krogstad, O. Møyner"
+      year: 2025
+      title: "Predictive digital twins for underground thermal energy storage using differentiable programming"
+      venue: "*3rd IACM Digital Twins in Engineering Conference (DTE 2025) & 1st ECCOMAS Artificial Intelligence and Computational Methods in Applied Science (AICOMAS 2025)*, 17-22 February 2025, Paris, France"
+      pdf: "/files/ghotst-digit-dte-aicomas-2025-no-video.pdf"
+    - authors: "Ø. Klemetsdal, O. Andersen"
+      year: 2024
+      title: "Proxy models for rapid simulation of underground thermal energy storage"
+      venue: "*Fifth EAGE Global Energy Transition Conference & Exhibition (GET 2024),* 4-7 November 2024, Rotterdam, The Netherlands"
+      pdf: "/files/ge_75_klemetsdal.pdf"
+    - authors: "Ø. Klemetsdal"
+      year: 2024
+      title: "Lavtemperatur geotermisk energi – Undergrunnen som varmekilde og varmelager** (in norwegian)"
+      venue: "S*eniorteknologenes høstkonferanse: Energi* (Tekna), 22 October 2024, Oslo"
+      pdf: "/files/ghost-digit-tenka-2024.pdf"
+    - authors: "Ø. Klemetsdal, O. Andersen, S. Krogstad"
+      year: 2023
+      title: "Towards digital twins for managing underground thermal energy storage"
+      venue: "*III International Conference on Computational Science and AI in Industry ([CSAI 2023](https://csai2023.cimne.com/))*. August 28-30, 2023, Trondheim, Norway"
+      pdf: "/files/ghost_digit-2.pdf"
+    - authors: "Ø. Klemetsdal, O. Andersen"
+      year: 2023
+      title: "Efficient Nonlinear Solution Strategies for Geothermal Energy Simulation"
+      venue: "*SIAM Conference on Mathematical & Computational Issues in the Geosciences ([GS23](https://www.siam.org/conferences/cm/conference/gs23))*. June 19-22, 2023, Bergen, Norway"
+      pdf: "/files/siam-gs23.pdf"
+    - authors: "Ø. Klemetsdal, O. Andersen, S. Krogstad"
+      year: 2023
+      title: "Derisking geothermal energy by digitalization: a framework for modelling and optimization of underground thermal energy storage systems"
+      venue: "*[GeoEnergy 2023](https://www.cger.no/geoenergy-2023/)*, June 5-6, Bergen, Norway"
+      pdf: "/files/geoenergy-2023.pdf"
+    - authors: "Ø. Klemetsdal, H. M. Nilsen, S. Krogstad, O. Andersen, E. Bastesen"
+      year: 2022
+      title: "Modeling and Optimization of Shallow Geothermal Heat Storage"
+      venue: "*European Conference on the Mathematics of Geological Reservoirs ([ECMOR 2022](https://eage.eventsair.com/ecmor-2022/))*. September 5-7, 2022, The Hague, The Netherlands"
+      pdf: "/files/ecmor-2022.pdf"
+    - authors: "Ø. Klemetsdal"
+      year: 2022
+      title: "Dynamic Coarsening for Geothermal Applications"
+      venue: "*8th European Congress on Computational Methods in Applied Sciences and Engineering ([ECCOMAS 2022](https://www.eccomas2022.org/frontal/))*. June 5-9, Oslo, Norway"
+      note: "Keynote"
+      pdf: "/files/eccomas-2022.pdf"
+    - authors: "Ø. Klemetsdal"
+      year: 2021
+      title: "Dynamic coarsening for efficient simulation of geothermal energy applications"
+      venue: "*13th InterPore Annual Meeting ([InterPore 2021](https://events.interpore.org/event/25/))*. May 31 – June 4, 2021, Online"
+      pdf: "/files/interpore-2021.pdf"
+    - authors: "Ø. Klemetsdal, H. M. Nilsen, O. Møyner, A. Moncorgé, K.-A. Lie"
+      year: 2021
+      title: "Nonlinear Domain Decomposition Preconditioning for Field-Scale Subsurface Flow Simulation"
+      venue: "*SIAM Conference on Mathematical & Computational Issues in the Geosciences ([GS21](https://www.siam.org/conferences/cm/conference/gs21)).* June 21-24, 2021, Online"
+    - authors: "Ø. Klemetsdal, O. Møyner, A. Moncorgé, H. M. Nilsen, K.-A. Lie"
+      year: 2021
+      title: "High-resolution compositional reservoir simulation with dynamic coarsening and local timestepping for unstructured grids"
+      venue: "*SPE Reservoir Simulation Conference (SPE RSC 2021)*. October 2021 – January 2022 (on-demand), Online"
+    - authors: "Ø. Klemetsdal, M.Collignon, O. Møyner, H. M.Nilsen, O. Andersen, K.-A. Lie"
+      year: 2020
+      title: "Geothermal Simulation Using MRST"
+      venue: "*12th InterPore Annual Meeting ([InterPore 2020](https://events.interpore.org/event/23/))*. August 31 – September 3, 2020, Online"
+      pdf: "/files/interpore-2020-geothermal.pdf"
+    - authors: "Ø. Klemetsdal, S. Krogstad, K.-A. Lie"
+      year: 2020
+      title: "Reduced-Physics Multilevel Monte Carlo Methods for Uncertainty Quantification in Complex Reservoirs"
+      venue: "*12th InterPore Annual Meeting ([InterPore 2020](https://events.interpore.org/event/23/)).* August 31 – September 3, 2020, Online"
+      pdf: "/files/interpore-2020-rpmc.pdf"
+    - authors: "Ø. Klemetsdal, A. Moncorgé, O. Møyner, K.-A. Lie"
+      year: 2020
+      title: "Additive Schwarz Preconditioned Exact Newton Method as a Nonlinear Preconditioner for Multiphase Porous Media Flow"
+      venue: "*17th European Conference on the Mathematics of Oil Recovery ([ECMOR XVII](https://eage.eventsair.com/ecmor-xvii/))*. September 14-17, 2020, Online"
+      pdf: "/files/ecmor-xvii.pdf"
+    - authors: "Ø. Klemetsdal, O. Møyner, X. Raynaud, K.-A. Lie"
+      year: 2020
+      title: "A Comparison of Consistent Discretizations for Elliptic Problems on Polyhedral Grids"
+      venue: "*Finite Volumes for Complex Applications IX – Methods, Theoretical Aspects, Examples ([FVCA IX](https://inspire.norceresearch.no/fvca9/-overview))*. June 15-19 2020, Online"
+      pdf: "/files/fvca-ix.pdf"
+    - authors: "Ø. Klemetsdal, O. Møyner, K.-A. Lie"
+      year: 2019
+      title: "Implicit high-resolution compositional simulation with optimal ordering of unknowns and adaptive spatial refinement"
+      venue: "*SPE Reservoir Simulation Conference (SPE RSC 2019)*. April 10-11, 2019, Galveston, Texas, USA"
+    - authors: "Ø. Klemetsdal, K.-A. Lie. O. Møyner, T. S. Mykkeltvedt"
+      year: 2019
+      title: "Comparison of implicit discontinuous Galerkin and Weno schemes on stratigraphic and unstructured grids"
+      venue: "*SIAM Conference on Mathematical & Computational Issues in the Geosciences ([GS19](https://www.siam.org/conferences/cm/conference/gs19))*. March 11-14, 2019, Houston, Texas, USA"
+      pdf: "/files/siam-gs19.pdf"
+    - authors: "Ø. Klemetsdal, O. Møyner, K.-A. Lie"
+      year: 2018
+      title: "Use of dynamically adapted basis functions to accelerate multiscale simulation of complex geomodels"
+      venue: "*16th European Conference on the Mathematics of Oil Recovery (ECMOR XVI)*. September 3-6, 2018, Barcelona, Spain"
+      pdf: "/files/ecmor-xvi.pdf"
+    - authors: "Ø. Klemetsdal, R. L. Berge, K.-A. Lie, H. M. Nilsen, O. Møyner"
+      year: 2017
+      title: "Unstructured gridding and consistent discretizations for reservoirs with faults and complex wells"
+      venue: "*SPE Reservoir Simulation Conference (SPE RSC 2017)*. February 20-22, 2017, Montgomery, Texas, USA"
+    - authors: "Ø. Klemetsdal, O. Møyner, K.-A. Lie"
+      year: 2017
+      title: "A feature-enriched multiscale solver for complex geomodels"
+      venue: "*SIAM Conference on Mathematical & Computational Issues in the Geosciences ([GS17](https://events.conventus.de/siam2017-wasdalos/))*. September 11-14, 2017, Erlangen, Germany"
+- title: "Tutorials and webinars"
+  items:
+    - authors: "Ø. Klemetsdal"
+      year: 2021
+      title: "Tutorial: Reservoir modelling and simulation with MRST"
+      venue: "*[Transform 2021](https://softwareunderground.org/events/transform-2021)*. April 6 – 23, 2021, Online"
+      pdf: "/files/transform-2021.pdf"
+      video: "https://www.youtube.com/live/0jBnG_eAeP4?feature=shared"
+    - authors: "Ø. Klemetsdal, H. H. Holm, A.-A. Grimstad"
+      year: 2021
+      title: "Ensemble Simulations With MRST With Examples from CO2 Foam Simulation"
+      venue: "*NCCS Webinar Series*. October 6, 2021, Online"
+      pdf: "/files/nccs-2021.pdf"
+    - authors: "Ø. Klemetsdal, O. Møyner, H.M. Nilsen, K.-A. Lie"
+      year: 2020
+      title: "How to use recent developments of the MATLAB Reservoir Simulation Toolbox for fast prototyping of complex fluid models"
+      venue: "*NCCS Webinar Series*. October 6, 2020, Online"
+      pdf: "/files/nccs-2020.pdf"
+- title: "Other"
+  items:
+    - authors: "Ø. Klemetsdal"
+      year: 2019
+      title: "Multilevel Monte Carlo Methods for Uncertainty Quantification in Reservoir Simulatio"
+      venue: "*PhD Defense Trial Lecture. Trondheim, Norway, November 27, 2019*"
+      pdf: "/files/multilevel_monte_carlo.pdf"
+    - authors: "Ø. Klemetsdal"
+      year: 2019
+      title: "Efficient Solvers for Field-Scale Simulation of Flow and Transport in Porous Media"
+      venue: "*PhD Defense. Trondheim, Norway, November 27, 2019*"
+      pdf: "/files/phd_thesis_klemetsdal.pdf"

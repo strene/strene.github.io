@@ -1,0 +1,25 @@
+{{- /*
+  Render organized events from data/events.yaml.
+  Each item: { title, role, url, details: [lines], about: [paragraphs], video }
+*/ -}}
+{{- range hugo.Data.events }}
+{{- /* Explicit start: browsers count <summary> (display: list-item) when numbering a reversed list. */}}
+<ol class="entries" reversed start="{{ len .items }}">
+  {{- range .items }}
+  <li>
+    <div class="entry-title">
+      {{- if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end -}}
+      {{- with .role }} <span class="entry-note">({{ . }})</span>{{ end -}}
+    </div>
+    {{- range .details }}<div class="entry-venue">{{ . | markdownify }}</div>{{ end }}
+    {{- with .video }}<div class="entry-links"><a href="{{ . }}">Video</a></div>{{ end }}
+    {{- with .about }}
+    <details class="entry-about">
+      <summary>More</summary>
+      {{- range . }}<p>{{ . | markdownify }}</p>{{ end }}
+    </details>
+    {{- end }}
+  </li>
+  {{- end }}
+</ol>
+{{- end }}

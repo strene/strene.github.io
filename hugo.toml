@@ -1,0 +1,102 @@
+baseURL = "https://strene.github.io/"
+locale = "en-us"
+title = "Øystein Klemetsdal"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[markup.goldmark.renderer]
+  # Allow inline HTML such as CO<sub>2</sub> in titles and posts.
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  description = "Senior research scientist at SINTEF Digital working on numerical simulation for geoenergy systems."
+  author = "Øystein Klemetsdal"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  ShowToc = false
+  # Pattern used by the entries shortcode to highlight your name in author lists.
+  ownName = "Ø\\s?\\.?\\s?Klemetsdal"
+
+  [params.profileMode]
+    enabled = true
+    title = "Øystein Klemetsdal"
+    subtitle = """Senior research scientist at [SINTEF Digital](https://www.sintef.no/en/digital/departments-new/applied-mathematics/computational-geoscience/) · PhD in applied mathematics
+
+My ambition is to fuel the energy transition by enabling better geoenergy systems through numerical simulations. My research sits at the intersection of mathematics, computer science and geoscience."""
+    imageUrl = "images/profile.jpg"
+    imageWidth = 160
+    imageHeight = 160
+    imageTitle = "Øystein Klemetsdal"
+
+    [[params.profileMode.buttons]]
+      name = "About"
+      url = "/about/"
+    [[params.profileMode.buttons]]
+      name = "Publications"
+      url = "/publications/"
+    [[params.profileMode.buttons]]
+      name = "Talks"
+      url = "/talks/"
+    [[params.profileMode.buttons]]
+      name = "Blog"
+      url = "/posts/"
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:oystein.klemetsdal@sintef.no"
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/strene"
+  [[params.socialIcons]]
+    name = "googlescholar"
+    url = "https://scholar.google.no/citations?user=QmSUVZQAAAAJ"
+  [[params.socialIcons]]
+    name = "orcid"
+    url = "https://orcid.org/0000-0002-2545-3124"
+  [[params.socialIcons]]
+    name = "researchgate"
+    url = "https://www.researchgate.net/profile/Oystein-Klemetsdal"
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/klemetsdal/"
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 10
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 20
+  [[menus.main]]
+    name = "Talks"
+    pageRef = "/talks"
+    weight = 30
+  [[menus.main]]
+    name = "Events"
+    pageRef = "/events"
+    weight = 40
+  [[menus.main]]
+    name = "Teaching"
+    pageRef = "/teaching"
+    weight = 50
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/posts"
+    weight = 60
+  [[menus.main]]
+    name = "Search"
+    pageRef = "/search"
+    weight = 70

@@ -1,0 +1,99 @@
+# Rendered by layouts/shortcodes/entries.html. Newest first within each section.
+- title: "Events"
+  items:
+    - title: "Hva varmer Norge når strømmen blir knapp? Geotermisk energi som del av fremtidens energiberedskap"
+      role: "ordstyrer"
+      details:
+        - "GEAN – Geothermal Energy Association of Norway, NORCE, SINTEF og GCE NODE"
+        - "*Arendalsuka 2026, August 12, 2026, Arendal, Norway*"
+      about:
+        - "**Technical and scientific contributions:** Kristin Flornes (EVP, NORCE) Kirsti Midttømme (NORCE), Hanne Kauko (SINTEF Energy), Jesper Moberg (Norsk Retningsboring)"
+        - "**Panel discussion:** Mani Hussaini (AP, Member of parliament, leader, Energi- og miljøkomiteen), Frøya Sjursæther (MDG, Member of parliament, member, Energi- og miljøkomiteen), Andreas Storbukås (Å Energi Varme)"
+        - "**Abstract:** Norge er sterkt avhengig av strøm for velferd, næringsliv og samfunnssikkerhet. Samtidig utfordres energisystemet av økt effektbehov, mer variabel produksjon og sårbarhet i strømnettet. Hva gjør vi når strømmen ikke strekker til?"
+        - "Dette arrangementet belyser hvordan geotermisk energi kan bidra til et mer robust og motstandsdyktig energisystem, og hvilken rolle slike løsninger kan spille i norsk energiberedskap fremover."
+        - "Vi samler aktører fra industri og forskning for korte innledninger og en påfølgende panelsamtale om hva dette betyr for norske politiske veivalg og energiberedskap."
+      video: "https://www.youtube.com/watch?v=dZVDEAKARJU"
+    - title: "Dedicated session: Next-generation simulators for geothermal energy"
+      details:
+        - "Ø Klemetsdal, A. Daniilidis"
+        - "*Sixth EAGE Global Energy Transition Conference & Exhibition (GET 2025)*, October 27-31 2025, Rotterdam, The Netherlands"
+      about:
+        - "**About:** Advanced reservoir simulators can predict the behavior of geothermal system over a wide range of scenarios, providing crucial insights that can guide decision-making processes all the way from planning to construction and operation. As such, robust and efficient simulation tools are key to de-risking geothermal energy projects by optimizing resource extraction, enhancing system performance, and reducing operational risks."
+        - "This session invites contributions on the latest advancements in simulation technology for geothermal energy, including forward and inverse modelling, uncertainty quantification, and use of AI and machine learning. We also invite contributions on case studies that demonstrate the practical applications of geothermal simulators in real-world projects."
+    - title: "Geilo Winter School 2025: Inverse Problems"
+      role: "main organizer"
+      url: "https://www.sintef.no/projectweb/geilowinterschool/2025-inverse-problems/"
+      details:
+        - "*January 19-24, Geilo, Norway*"
+      about:
+        - "**About:** The 25th Geilo Winter School focused on Inverse problems, with topics ranging from solving inverse problems with Julia’s SciML, water waves, geosteering, and machine learning."
+        - "**Lecturers:** Adrian Kirkeby (Simula), Chris Rackauckas (JuliaHub, PumasAI, MIT), Sergey Alyaev (NORCE), Giovanni Alberti (University of Genoa)"
+    - title: "Dedicated session: Direct Heat Geothermal Energy: Importance of Forward Modelling and Data Assimilation"
+      details:
+        - "D. Voskov, Ø. Klemetsdal"
+        - "*85th EAGE Annual Conference & Exhibition*, June 2024, Oslo, Norway"
+      about:
+        - "**About:** Heating and cooling demands almost 50% of the EU’s total gross energy consumption. A large portion of this energy can be delivered by direct heat from geothermal resources. In this session, we discuss how numerical modeling and data assimilation can help in improving the energy production from direct heat systems."
+    - title: "Minisymposium: Predictive Digital Twins"
+      url: "https://eccomas2024.org/event/area/4f188672-5968-11ee-a4f3-000c29ddfc0c"
+      details:
+        - "T. Kvamsdal, K. Mathisen, Ø. Klemetsdal"
+        - "*9th European Congress on Computational Methods in Applied Sciences and Engineering*, 3-7 June 2024, Lisbon, Portugal"
+      about:
+        - "**About:** This MS will have a special emphasis on enabling technologies for Digital Twins, where we adopt the following definition of a Digital Twin: A digital twin is defined as a virtual representation of a physical asset, or a process enabled through data and simulators for real-time prediction, optimization, monitoring, control, and decision-making. To enable predictive twins, one may utilize Hybrid Analysis and Modelling (HAM) that combines classical Physic-Based Methods (PBM) accelerated by means of Reduced Order Modelling (ROM) together with Data-Driven Methods (DDM) based on sensor measurement analysed by use of Machine Learning (ML). Pure Data-Driven Methods based on sensor measurement analysed by any means of AI is also welcome. In general, this MS welcome contributions on enabling technologies that can facilitate Predictive Digital Twins. Advanced applications of Predictive Digital Twins are also welcome."
+    - title: "Geilo Winter School 2024: Graphs and Applications"
+      role: "co-organizer"
+      url: "https://www.sintef.no/projectweb/geilowinterschool/2024-winter-school/"
+      details:
+        - "*January 21-26, Geilo, Norway*"
+      about:
+        - "**About:** The 24th Geilo Winter School took a dive into the world of graphs and their applications, covering topics from how to best model graphs in Python to spectral theory to graph neural networks."
+    - title: "MRST Symposium 2023"
+      role: "co-chair"
+      url: "https://www.sintef.no/projectweb/mrst/mrst-symposium-2023/"
+      details:
+        - "*Online, September 26-27, 202*3"
+      about:
+        - "**About:** The second MRST symposium was held on 26th and 27th September 2023. The symposium had over 190 registered participants and consisted of several talks and poster presentations with contributions from the core development team at SINTEF as well as the wider MRST community."
+    - title: "Minisymposium: Practical Simulation of Geothermal Energy Systems"
+      url: "https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=77029"
+      details:
+        - "Ø. Klemetsdal, O. Andersen"
+        - "*SIAM Conference on Mathematical & Computational Issues in the Geosciences ([GS23](https://www.siam.org/conferences/cm/conference/gs23))*. June 19-22, 2023, Bergen, Norway"
+      about:
+        - "**About:** Geothermal energy can become imperative in order to meet the world’s future energy demand. Deep geothermal energy extraction has the potential to provide large amounts of stable and reliable energy with a very low carbon footprint, and the subsurface provides a highly scalable means of buffering imbalance between heating/cooling supply and demand. However, high cost, technological limitations and large uncertainties have so far limited large-scale, global adoption. Key to tackling these challenges is robust, efficient, and accurate simulation technology. Simulation of geothermal energy is a truly multiscale problem: heat is rapidly advected through fractures and high-permeability regions and slowly conducted into the solid rock; high-enthalpy systems exhibit sharp interfaces delineating regions of distinctly different fluid properties; and the subsurface can have extreme and abrupt variations in geological parameters, possibly further amplified by mechanical effects. Moreover, geothermal plants require production facilities that may include boreholes, heat exchangers, heat pumps, and end users, all of which contribute model parameters that need tuning in order to fit observations and operational conditions. This minisymposium focuses on challenges related to practical modeling and simulation of geothermal energy systems. We invite contributions related to all aspects, including modeling, gridding, discretization, linear and nonlinear solution strategies, and optimization."
+    - title: "Geilo Winter School 2023: Computational Statistics"
+      role: "co-organizer"
+      url: "https://www.sintef.no/projectweb/geilowinterschool/2023-23rd-geilo-winter-school/"
+      details:
+        - "*January 22-27, Geilo, Norway*"
+      about:
+        - "**About:** The 23rd Geilo Winter School covered the topic of computational statistics, which is of great importance in a number of modern applications. The lectures ranged from introductions to Monte Carlo methods, MCMC and friends, Bayesian inference and Integrated Nested Laplace Approximation to using Julia for computational statistics and even covered some reinforcement learning."
+    - title: "Geilo Winter School 2022: Continuous Optimization"
+      role: "co-organizer"
+      url: "https://www.sintef.no/projectweb/geilowinterschool/2022-22nd-geilo-winter-school/"
+      details:
+        - "*January 24-28, Geilo, Norway*"
+      about:
+        - "**About:** Continuous optimization is the study of maximizing functions of continuous variables. Such problems are generally intractable without additional conditions and constraints, but for many specific cases, theoretical research has led to the development of very useful algorithms for practical applications. Today, such algorithms constitute the workhorse in a diverse range of applications spanning from robotics over machine learning to economics. Recent successes in the field include progress in compressed sensing and advances in large-scale optimization. In the school of 2022 we looked into a number of exciting topics ranging from continuous optimization basics to topics like shape optimization, PDE-constrained optimization, and the relationship between machine learning and optimization."
+    - title: "MRST Symposium 2021"
+      role: "co-chair"
+      url: "https://www.sintef.no/projectweb/mrst/mrst-symposium-2021/"
+      details:
+        - "*Online, September 14-15, 2021*"
+      about:
+        - "**About:** The first MRST Symposium took place online from 14th / 15th September 2021. The event had 169 registered participants and brought together a range of MRST users with many, varying interests with the aim of sharing experiences and inspiring each other in new scientific directions. The symposium consisted of 9 plenary talks from prominent users, panel discussions with the opportunity to meet the developers here at SINTEF, and a poster session featuring 17 different contribution. The event was free to attend."
+    - title: "Geilo Winter School 2021: Explainable Algorithms"
+      role: "co-organizer"
+      url: "https://www.sintef.no/projectweb/geilowinterschool/2021/"
+      details:
+        - "*January 25-29, Geilo, Norway*"
+      about:
+        - "**About:** The past decade has seen impressive developments in powerful machine learning algorithms. These methods have been most successful when applied to problems where other tools are not readily available, and today frequently guide many decision-making processes. Much recent research focuses on applying these methods in areas where machine learning and statistical methods are not commonly part of the toolbox in order to tackle parts of the problem that are hard to solve by traditional approaches. In these cases, a proper understanding of what the algorithms are in fact telling us is very important. An example is in numerical simulation, where machine learning can be used for parameter estimation, acceleration of linear and nonlinear solvers, or even as proxy models where the governing equations merely serve as physical constraints. On the other hand, numerical tools can also be used to enhance our understanding of applied machine learning algorithms. In the 2021 winter school, we took a deep dive into explainable algorithms, and aimed to understand how an algorithm can be efficient, robust and comprehensible at the same time."
+    - title: "Geilo Winter School 2020: Modern Techniques and Algorithms in High-Performance Computing"
+      role: "co-organizer"
+      url: "https://www.sintef.no/projectweb/geilowinterschool/2020/"
+      details:
+        - "*January 19-24, Geilo, Norway*"
+      about:
+        - "**About:** Modern multicore and parallel CPU and GPU architectures have made it possible to handle problems that were far out of reach not so long ago. Moreover, there is an increasing interest in quantum computers, which have the potential of opening entirely new avenues of algorithmic research. Exploiting the numerical potential of modern computing platforms requires knowledge and training in high-performance computing (HPC). This winter school looked at important topics related to HPC, including GPU computing, Quantum computing, Automatic differentiation, and Distributed parallelism."

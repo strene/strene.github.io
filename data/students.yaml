@@ -1,0 +1,23 @@
+# Rendered by layouts/shortcodes/entries.html. Newest first within each section.
+- title: "Supervised students"
+  items:
+    - authors: "Ingvild S. Devold"
+      year: 2023
+      title: "Graph-based methods for data-driven reservoir modeling"
+      venue: "Master’s thesis, Norwegian University of Science and Technology. Main supervisor: K.-A. Lie. Co-superviors: S. Krogstad, Ø. Klemetsdal"
+      url: "https://hdl.handle.net/11250/3095606"
+    - authors: "Sondre Husøy"
+      year: 2023
+      title: "Constrained generation of Voronoi meshes using inscribed sphere distance"
+      venue: "Master’s thesis, Norwegian University of Science and Technology. Main supervisor: K.-A. Lie. Co-superviors: Ø. Klemetsdal, A. Johansson"
+      url: "https://hdl.handle.net/11250/3094276"
+    - authors: "Duy Duc Khuat"
+      year: 2022
+      title: "Improved optimization methods for adjoint-based training of reduced-order models"
+      venue: "Master’s thesis, Norwegian University of Science and Technology. Main supervisor: K.-A. Lie. Co-superviors: S. Krogstad, Ø. Klemetsdal"
+      url: "https://hdl.handle.net/11250/3029441"
+    - authors: "Andreas Bjelland Berg"
+      year: 2022
+      title: "Combining Gmsh and MRST – Developing software for more efficient grid creation in two dimensions"
+      venue: "Bachelor’s thesis, Norwegian University of Science and Technology. Main supervisor: K.-A. Lie. Co-superviors: Ø. Klemetsdal, A. Johansson"
+      url: "https://hdl.handle.net/11250/3020491"
