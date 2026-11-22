@@ -28,47 +28,49 @@ enableRobotsTXT = true
   # Pattern used by the entries shortcode to highlight your name in author lists.
   ownName = "Ø\\s?\\.?\\s?Klemetsdal"
 
-  [params.profileMode]
-    enabled = true
-    title = "Øystein Klemetsdal"
-    subtitle = """Senior research scientist at [SINTEF Digital](https://www.sintef.no/en/digital/departments-new/applied-mathematics/computational-geoscience/) · PhD in applied mathematics
+  # Author sidebar on every page (layouts/_partials/sidebar.html).
+  [params.sidebar]
+    name = "Øystein Klemetsdal"
+    title = "Senior Research Scientist"
+    affiliation = "[SINTEF Digital](https://www.sintef.no/en/digital/departments-new/applied-mathematics/computational-geoscience/)"
+    location = "Oslo, Norway"
+    image = "images/profile.jpg"
 
-My ambition is to fuel the energy transition by enabling better geoenergy systems through numerical simulations. My research sits at the intersection of mathematics, computer science and geoscience."""
-    imageUrl = "images/profile.jpg"
-    imageWidth = 160
-    imageHeight = 160
-    imageTitle = "Øystein Klemetsdal"
+  # Home page: welcome text followed by the latest blog posts.
+  [params.homeInfoParams]
+    Title = "Welcome!"
+    Content = """My ambition is to fuel the energy transition by enabling better geoenergy systems through numerical simulations. I work as a senior research scientist in the applied computational sciences group at SINTEF Digital, and my research is in the intersection between mathematics, computer science, and geoscience.
 
-    [[params.profileMode.buttons]]
-      name = "About"
-      url = "/about/"
-    [[params.profileMode.buttons]]
-      name = "Publications"
-      url = "/publications/"
-    [[params.profileMode.buttons]]
-      name = "Talks"
-      url = "/talks/"
-    [[params.profileMode.buttons]]
-      name = "Blog"
-      url = "/posts/"
+On this website, you will find information about my [research](/about/), including [publications](/publications/), [talks](/talks/), [teaching](/teaching/), and the occasional blog post. Do not hesitate to reach out!"""
 
+  # Links in the sidebar. name = icon, title = label shown next to it.
   [[params.socialIcons]]
     name = "email"
+    title = "Email"
     url = "mailto:oystein.klemetsdal@sintef.no"
   [[params.socialIcons]]
+    name = "briefcase"
+    title = "SINTEF profile"
+    url = "https://www.sintef.no/en/all-employees/employee/oystein.klemetsdal/"
+  [[params.socialIcons]]
     name = "github"
+    title = "GitHub"
     url = "https://github.com/strene"
   [[params.socialIcons]]
     name = "googlescholar"
+    title = "Google Scholar"
     url = "https://scholar.google.no/citations?user=QmSUVZQAAAAJ"
   [[params.socialIcons]]
     name = "orcid"
+    title = "ORCID"
     url = "https://orcid.org/0000-0002-2545-3124"
   [[params.socialIcons]]
     name = "researchgate"
+    title = "ResearchGate"
     url = "https://www.researchgate.net/profile/Oystein-Klemetsdal"
   [[params.socialIcons]]
     name = "linkedin"
+    title = "LinkedIn"
     url = "https://www.linkedin.com/in/klemetsdal/"
 
 [menus]

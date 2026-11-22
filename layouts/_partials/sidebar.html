@@ -1,0 +1,44 @@
+{{- /*
+  Author sidebar shown on every page. Configured under [params.sidebar] in hugo.toml;
+  the links come from [[params.socialIcons]] (name = icon, title = label).
+*/ -}}
+{{- with site.Params.sidebar }}
+<aside class="sidebar" aria-label="About the author">
+  <div class="sidebar-card">
+    {{- with .image }}
+    {{- with resources.Get . }}
+    {{- $img := .Fill "320x320 Center q85" }}
+    <a class="sidebar-avatar" href="{{ "about/" | relURL }}">
+      <img src="{{ $img.RelPermalink }}" width="160" height="160" alt="{{ site.Params.sidebar.name }}">
+    </a>
+    {{- end }}
+    {{- end }}
+    <div class="sidebar-text">
+      <p class="sidebar-name">{{ .name }}</p>
+      {{- with .title }}<p class="sidebar-title">{{ . }}</p>{{ end }}
+      {{- with .affiliation }}<p class="sidebar-affiliation">{{ . | markdownify }}</p>{{ end }}
+      {{- with .location }}<p class="sidebar-location">{{ . }}</p>{{ end }}
+    </div>
+  </div>
+  {{- with site.Params.socialIcons }}
+  <ul class="sidebar-links">
+    {{- range . }}
+    {{- $external := not (hasPrefix .url "mailto:") }}
+    <li>
+      <a href="{{ trim .url " " | safeURL }}" {{ if $external }}target="_blank" rel="noopener noreferrer me"{{ end }} title="{{ .title | default .name }}">
+        {{- if eq .name "briefcase" -}}
+        {{- /* Not in PaperMod's icon set; drawn in the same stroke style. */ -}}
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+        {{- else -}}
+        {{- partial "svg.html" . -}}
+        {{- end -}}
+        <span>{{ .title | default (.name | title) }}</span>
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+  {{- end }}
+</aside>
+{{- end }}

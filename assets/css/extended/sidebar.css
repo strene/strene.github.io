@@ -1,0 +1,149 @@
+/* Author sidebar (layouts/_partials/sidebar.html) and the two-column page layout (layouts/baseof.html). */
+:root {
+  --sidebar-width: 230px;
+}
+
+.layout {
+  max-width: calc(var(--nav-width) + var(--gap) * 2);
+  margin: 0 auto;
+  padding: 0 var(--gap);
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  column-gap: calc(var(--gap) * 1.5);
+}
+
+/* Inside the grid, the main column fills its track instead of centring itself. */
+.layout > .main {
+  max-width: none;
+  margin: 0;
+  padding: var(--gap) 0;
+  min-width: 0;
+}
+
+.sidebar {
+  position: sticky;
+  top: var(--gap);
+  align-self: start;
+  padding: var(--gap) 0;
+  font-size: 0.92rem;
+}
+
+.sidebar-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sidebar-avatar img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--border);
+}
+
+.sidebar-text p {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.sidebar-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 4px !important;
+}
+
+.sidebar-title,
+.sidebar-affiliation {
+  color: var(--content);
+}
+
+.sidebar-affiliation a {
+  box-shadow: 0 1px 0 var(--secondary);
+}
+
+.sidebar-location {
+  color: var(--secondary);
+  margin-top: 4px !important;
+}
+
+.sidebar-links {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--border);
+}
+
+.sidebar-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+  color: var(--secondary);
+}
+
+.sidebar-links a:hover {
+  color: var(--primary);
+}
+
+.sidebar-links svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* The home page's welcome box would repeat the sidebar's links. */
+.home-info .entry-footer {
+  display: none;
+}
+
+/* Narrow screens: one column, sidebar becomes a compact card above the content. */
+@media screen and (max-width: 860px) {
+  .layout {
+    display: block;
+  }
+
+  .sidebar {
+    position: static;
+    padding: var(--gap) 0 0;
+  }
+
+  .sidebar-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .sidebar-avatar img {
+    width: 72px;
+    height: 72px;
+    border-width: 2px;
+  }
+
+  .sidebar-name {
+    font-size: 1.1rem;
+  }
+
+  .sidebar-location {
+    display: none;
+  }
+
+  .sidebar-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    margin-top: 12px;
+    padding: 10px 0 0;
+  }
+
+  .sidebar-links span {
+    display: none;
+  }
+
+  .sidebar-links svg {
+    width: 22px;
+    height: 22px;
+  }
+}
