@@ -26,7 +26,7 @@
       {{- with .doi }}<a href="{{ . }}">DOI</a>{{ end }}
       {{- with .book_doi }}<a href="{{ . }}">Book</a>{{ end }}
       {{- with .url }}<a href="{{ . }}">Link</a>{{ end }}
-      {{- with .pdf }}<a href="{{ . | relURL }}">PDF</a>{{ end }}
+      {{- with .pdf }}<a href="{{ . | relURL }}" target="_blank" rel="noopener">PDF</a>{{ end }}
       {{- with .video }}<a href="{{ . }}">Video</a>{{ end }}
       {{- with .sharedit }}<a href="{{ . }}">SharedIt</a>{{ end }}
       {{- if .bibtex }}<button type="button" class="entry-bib-toggle" aria-expanded="false">BibTeX</button>{{ end }}

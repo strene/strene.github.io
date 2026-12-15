@@ -1,0 +1,12 @@
+{{- /*
+  Markdown link renderer: same output as Hugo's default, except that links to PDF files
+  open in a new tab so readers don't leave the page.
+*/ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $isPDF := strings.HasSuffix (lower $u.Path) ".pdf" -}}
+<a href="{{ .Destination | safeURL }}"
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- if $isPDF }} target="_blank" rel="noopener"{{ end }}>
+  {{- .Text -}}
+</a>
+{{- /**/ -}}
